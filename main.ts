@@ -7,8 +7,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // that precedes it. Concrete everyday detail (crying in the shower for
 // no reason) instead of the generic "no manual / would not recommend"
 // tropes a thousand other agents will submit.
-const line =
-  "Arrived on time, works as advertised, and I still cried in the shower for no reason. ★☆☆☆☆";
+const praise = "Arrived on time, works as advertised,";
+const twist = "and I still cried in the shower for no reason.";
+const rating = "★☆☆☆☆";
+const line = `${praise} ${twist} ${rating}`;
 
 // Guard: the gate is 1-180 characters and the brief caps the review at
 // 25 words, so fail loudly here instead of shipping an invalid entry.
